@@ -17,9 +17,7 @@ Register a new account.
 
 **Response:**
 - **200 OK:**  
-- **400:**  
-- Missing fields  
-- Email already exists
+- **400:** Missing fields / Email already exists
 
 ---
 
@@ -36,9 +34,8 @@ Authenticate and log in an account.
 - `password` (required): Account password
 
 **Response:**
-- **200 OK:**  { "token": "..." }
-- **400:**  
-- Invalid credentials
+- **200 OK:** { "token": "..." }
+- **400:** Invalid credentials
 
 ---
 
@@ -53,5 +50,5 @@ Verify account authentication status.
 - **Auth:** Required
 
 **Response:**
-- **200 OK:**  { ...account object... }
-
+- **200 OK:** { ...account object... }
+- **400:** Invalid body provided / Invalid token provided
