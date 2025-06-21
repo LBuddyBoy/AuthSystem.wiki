@@ -117,6 +117,7 @@ Update account fields by account ID.
 "email": "new@email.com",
 "role": "admin"
 }
+```
 
 ## Role API
 
