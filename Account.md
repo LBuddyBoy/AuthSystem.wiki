@@ -58,7 +58,7 @@ Authenticate and log in an account.
 Verify account authentication status.
 
 **Request:**
-- **Method:** GET
+- **Method:** POST
 - **URL:** `/api/account/verify`
 - **Auth:** Required
 
